@@ -2,7 +2,7 @@
 
 **Jason Davies** · [jason@jasondavies.com](mailto:jason@jasondavies.com) · 17 December 2026
 
-[Paper (PDF)](colouring18.pdf) · [LaTeX source](colouring18.tex) · [Grid (text)](colouring18.txt) · [Figure (SVG)](grid18.svg) · [Lean proof](Colouring18.lean)
+[Hexagon 2612.03565](https://hexagonmath.org/2612.03565) · [Paper (PDF)](colouring18.pdf) · [LaTeX source](colouring18.tex) · [Grid (text)](colouring18.txt) · [Figure (SVG)](grid18.svg) · [Lean proof](Colouring18.lean)
 
 **An 18-row grid admits a rectangle-free five-colouring if and only if
 it has at most 31 columns.** In the grid below, no two rows agree in the
